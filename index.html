@@ -1376,7 +1376,7 @@ function choose(n,auto=false){
   el('labName'+i).textContent=d.names[i];el('labText'+i).textContent=d.captions[i];
   canvases[i].setAttribute('aria-label',d.aria[i]);
  }
- el('labFormula').textContent=d.formula;el('labChoice').hidden=n!==2;
+ el('labChoice').hidden=n!==2;
  update(true);if(auto&&!reduced.matches)start()
 }
 tabs.forEach((b,i)=>b.addEventListener('click',()=>{seen=true;choose(i,true)}));
